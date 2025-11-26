@@ -1,0 +1,153 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "eafc1ddb-514e-4a2f-b4c8-614bbe8806bf",
+  "files": [],
+  "subMetas": {
+    "49b7c": {
+      "importer": "gltf-mesh",
+      "uuid": "eafc1ddb-514e-4a2f-b4c8-614bbe8806bf@49b7c",
+      "displayName": "",
+      "id": "49b7c",
+      "name": "柱体.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 550
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "41ac8": {
+      "importer": "gltf-mesh",
+      "uuid": "eafc1ddb-514e-4a2f-b4c8-614bbe8806bf@41ac8",
+      "displayName": "",
+      "id": "41ac8",
+      "name": "Cube.001.mesh",
+      "userData": {
+        "gltfIndex": 1,
+        "triangleCount": 1320
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9d07e": {
+      "importer": "gltf-mesh",
+      "uuid": "eafc1ddb-514e-4a2f-b4c8-614bbe8806bf@9d07e",
+      "displayName": "",
+      "id": "9d07e",
+      "name": "柱体.003.mesh",
+      "userData": {
+        "gltfIndex": 2,
+        "triangleCount": 297
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "9688c": {
+      "importer": "gltf-mesh",
+      "uuid": "eafc1ddb-514e-4a2f-b4c8-614bbe8806bf@9688c",
+      "displayName": "",
+      "id": "9688c",
+      "name": "柱体.004.mesh",
+      "userData": {
+        "gltfIndex": 3,
+        "triangleCount": 297
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "b4e6b": {
+      "importer": "gltf-material",
+      "uuid": "eafc1ddb-514e-4a2f-b4c8-614bbe8806bf@b4e6b",
+      "displayName": "",
+      "id": "b4e6b",
+      "name": "Material.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "33a97": {
+      "importer": "gltf-scene",
+      "uuid": "eafc1ddb-514e-4a2f-b4c8-614bbe8806bf@33a97",
+      "displayName": "",
+      "id": "33a97",
+      "name": "ShirokoRobo.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "eafc1ddb-514e-4a2f-b4c8-614bbe8806bf@49b7c",
+        "eafc1ddb-514e-4a2f-b4c8-614bbe8806bf@41ac8",
+        "eafc1ddb-514e-4a2f-b4c8-614bbe8806bf@9d07e",
+        "eafc1ddb-514e-4a2f-b4c8-614bbe8806bf@9688c"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "eafc1ddb-514e-4a2f-b4c8-614bbe8806bf@b4e6b"
+      ],
+      "scenes": [
+        "eafc1ddb-514e-4a2f-b4c8-614bbe8806bf@33a97"
+      ]
+    }
+  }
+}

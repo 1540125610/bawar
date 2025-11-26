@@ -1,0 +1,26 @@
+{
+  "__version__": "1.0.6",
+  "physics": {
+    "collisionGroups": [
+      {
+        "index": 1,
+        "name": "group"
+      },
+      {
+        "index": 2,
+        "name": "player"
+      }
+    ],
+    "collisionMatrix": {
+      "0": 1,
+      "1": 6,
+      "2": 6
+    }
+  },
+  "layer": [
+    {
+      "name": "land",
+      "value": 1
+    }
+  ]
+}
